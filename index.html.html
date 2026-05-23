@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinSecure Shield & Explorer - FIAP 2026</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        cyber: {
+                            black: '#030712',
+                            grayDark: '#0b0f19',
+                            grayMedium: '#111827',
+                            grayLight: '#1f2937',
+                            neonGreen: '#10b981',
+                            neonBlue: '#06b6d4',
+                            neonRed: '#f43f5e',
+                            neonPurple: '#a855f7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #030712;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(16, 185, 129, 0.04) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(6, 182, 212, 0.04) 0px, transparent 50%),
+                radial-gradient(at 50% 50%, rgba(168, 85, 247, 0.02) 0px, transparent 50%);
+            background-attachment: fixed;
+        }
+
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #0b0f19; }
+        ::-webkit-scrollbar-thumb { background: #1f2937; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #10b981; }
+    </style>
+</head>
+<body class="text-gray-100 antialiased font-sans">
+
+    <header class="border-b border-cyber-grayLight bg-cyber-black/90 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gradient-to-tr from-cyber-neonGreen to-cyber-neonBlue rounded-lg flex items-center justify-center">
+                    <span class="font-display font-extrabold text-cyber-black text-xl">FS</span>
+                </div>
+                <div>
+                    <h1 class="font-display font-bold text-lg leading-tight tracking-wider text-white">
+                        FINSECURE <span class="text-cyber-neonGreen">PORTAL</span>
+                    </h1>
+                    <p class="text-[10px] font-mono text-cyber-neonBlue tracking-widest uppercase">FIAP - Segurança & Confiabilidade 2026</p>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium font-mono">
+                <a href="#projeto" class="text-gray-300 hover:text-cyber-neonGreen transition-all flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-cyber-neonGreen inline-block"></span> Projeto</a>
+                <a href="#video-section" class="text-gray-300 hover:text-cyber-neonGreen transition-all flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-yellow-400 inline-block"></span> Vídeo</a>
+                <a href="#slides-section" class="text-gray-300 hover:text-cyber-neonGreen transition-all flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-cyber-neonBlue inline-block"></span> Slides</a>
+                <a href="#relatorio-section" class="text-gray-300 hover:text-cyber-neonGreen transition-all flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-cyber-neonPurple inline-block"></span> Relatório</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+
+        <!-- Projeto -->
+        <section id="projeto" class="relative overflow-hidden rounded-2xl border border-cyber-grayLight bg-cyber-grayDark/60 p-6 sm:p-8 backdrop-blur-sm">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="space-y-4 lg:col-span-2">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-cyber-neonGreen/10 border border-cyber-neonGreen/30 rounded-full text-xs font-mono text-cyber-neonGreen">
+                        <span class="w-2 h-2 rounded-full bg-cyber-neonGreen animate-pulse"></span> PORTAL DE ENTREGA ATIVO
+                    </div>
+                    <h2 class="font-display text-3xl font-extrabold tracking-tight text-white leading-none">Segurança, Confiabilidade e Riscos em IA Bancária</h2>
+                    <p class="text-gray-400 text-sm leading-relaxed">Professor, este portal centraliza toda a entrega do nosso trabalho final. Abaixo, você tem acesso imediato aos arquivos originais no Google Drive e ao vídeo da apresentação no YouTube.</p>
+                    <div class="flex flex-wrap gap-3 pt-4">
+                        <a href="https://www.youtube.com/watch?v=7T9VSalArC4" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-red-600/20 hover:bg-red-600/40 border border-red-500/50 text-red-400 text-xs font-mono rounded flex items-center gap-2 transition-all">▶️ Assistir no YouTube</a>
+                        <!-- Links corrigidos -->
+                        <a href="https://drive.google.com/file/d/1ukP1wRLAcvWUSrrCbxohHefW_LAKmTAR/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-cyber-neonBlue/20 hover:bg-cyber-neonBlue/40 border border-cyber-neonBlue/50 text-cyber-neonBlue text-xs font-mono rounded flex items-center gap-2 transition-all">📄 Abrir Relatório (Drive)</a>
+                        <a href="https://drive.google.com/file/d/1Xd_5zNzgPhUjcibgwhEukppsRV92zRAF/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-cyber-neonPurple/20 hover:bg-cyber-neonPurple/40 border border-cyber-neonPurple/50 text-cyber-neonPurple text-xs font-mono rounded flex items-center gap-2 transition-all">📊 Abrir Slides (Drive)</a>
+                    </div>
+                </div>
+                <div class="bg-cyber-grayMedium/60 border border-cyber-grayLight rounded-xl p-5 space-y-4">
+                    <h3 class="text-xs font-mono text-cyber-neonBlue tracking-widest uppercase">EQUIPE EXECUTIVA</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                        <div class="p-2 bg-cyber-grayDark/80 rounded border border-cyber-grayLight"><span class="font-bold text-white block">Filemom Andrade</span><span class="text-[10px] font-mono text-gray-400">RM 368565</span></div>
+                        <div class="p-2 bg-cyber-grayDark/80 rounded border border-cyber-grayLight"><span class="font-bold text-white block">Gustavo Lapa</span><span class="text-[10px] font-mono text-gray-400">RM 368324</span></div>
+                        <div class="p-2 bg-cyber-grayDark/80 rounded border border-cyber-grayLight"><span class="font-bold text-white block">Davi Ruela</span><span class="text-[10px] font-mono text-gray-400">RM 369106</span></div>
+                        <div class="p-2 bg-cyber-grayDark/80 rounded border border-cyber-grayLight"><span class="font-bold text-white block">Stefano Martins</span><span class="text-[10px] font-mono text-gray-400">RM 368534</span></div>
+                        <div class="p-2 bg-cyber-grayDark/80 rounded border border-cyber-grayLight"><span class="font-bold text-white block">Jose Scott</span><span class="text-[10px] font-mono text-gray-400">RM 369118</span></div>
+                        <div class="p-2 bg-cyber-grayDark/80 rounded border border-cyber-grayLight"><span class="font-bold text-white block">Kisy Trevisan</span><span class="text-[10px] font-mono text-gray-400">RM 367443</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vídeo -->
+        <section id="video-section" class="space-y-4 scroll-mt-24">
+            <h3 class="font-display text-2xl font-bold text-white flex items-center gap-2"><span class="text-yellow-400">#01</span> Vídeo de Apresentação e Pitch</h3>
+            <div class="w-full bg-cyber-grayDark border border-cyber-grayLight rounded-xl p-2 sm:p-4">
+                <div class="relative w-full h-[300px] sm:h-[500px] bg-black rounded-lg overflow-hidden group">
+                    <iframe class="absolute inset-0 w-full h-full" src="https://www.youtube-nocookie.com/embed/7T9VSalArC4" title="Segurança em IA Bancária" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slides -->
+        <section id="slides-section" class="space-y-4 scroll-mt-24">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <h3 class="font-display text-2xl font-bold text-white flex items-center gap-2"><span class="text-cyber-neonBlue">#02</span> Slides de Apresentação</h3>
+                <a href="https://drive.google.com/file/d/1Xd_5zNzgPhUjcibgwhEukppsRV92zRAF/view" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-cyber-neonBlue/10 hover:bg-cyber-neonBlue/20 border border-cyber-neonBlue/30 text-cyber-neonBlue text-xs font-mono rounded flex items-center gap-2 transition-all">↗ Tela Cheia</a>
+            </div>
+            <div class="w-full bg-white border border-cyber-grayLight rounded-xl p-1 shadow-2xl">
+                <iframe src="https://drive.google.com/file/d/1Xd_5zNzgPhUjcibgwhEukppsRV92zRAF/preview" class="w-full h-[750px] sm:h-[900px] rounded-lg border-0" allow="autoplay"></iframe>
+            </div>
+        </section>
+
+        <!-- Relatório -->
+        <section id="relatorio-section" class="space-y-4 scroll-mt-24">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <h3 class="font-display text-2xl font-bold text-white flex items-center gap-2"><span class="text-cyber-neonPurple">#03</span> Relatório Acadêmico</h3>
+                <a href="https://drive.google.com/file/d/1ukP1wRLAcvWUSrrCbxohHefW_LAKmTAR/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-cyber-neonPurple/20 hover:bg-cyber-neonPurple/40 border border-cyber-neonPurple/50 text-cyber-neonPurple text-xs font-mono rounded flex items-center justify-center gap-2 transition-all shrink-0">Abrir no Google Drive ↗</a>
+            </div>
+            <div class="w-full bg-cyber-grayDark border border-cyber-grayLight rounded-xl p-2 sm:p-4">
+                <iframe src="https://drive.google.com/file/d/1ukP1wRLAcvWUSrrCbxohHefW_LAKmTAR/preview" class="w-full h-[400px] sm:h-[600px] rounded-lg border-0 bg-white" allow="autoplay"></iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-cyber-grayLight bg-cyber-grayDark mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 bg-cyber-neonGreen text-cyber-black font-display font-extrabold flex items-center justify-center rounded">FIAP</div>
+                <div>
+                    <span class="text-xs text-gray-500 block font-mono">FIAP ON - SEGURANÇA, CONFIABILIDADE E RISCOS EM IA</span>
+                    <span class="text-sm font-semibold text-white">FIAP Engenharia de IA // Ano Acadêmico 2026</span>
+                </div>
+            </div>
+            <div class="text-center md:text-right font-mono text-[10px] text-gray-500">
+                <span>REPOSITÓRIO SEGURO DE ENTREGAS // CONFIABILIDADE 100% GARANTIDA</span>
+                <p class="mt-1 font-sans">© 2026 FIAP - Trabalho Acadêmico. Todos os direitos reservados à Equipe Horizon Consulting.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
